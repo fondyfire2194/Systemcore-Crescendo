@@ -42,6 +42,19 @@ public class Drivetrain {
 
   public Drivetrain() {
     imu.resetYaw();
+    frontLeft.resetDrivePosition();
+    frontRight.resetDrivePosition();
+    backLeft.resetDrivePosition();
+    backRight.resetDrivePosition();
+
+    frontLeft.resetAngle();
+    frontRight.resetAngle();
+    backLeft.resetAngle();
+    backRight.resetAngle();
+
+
+
+    
   }
 
   /**
@@ -80,5 +93,12 @@ public class Drivetrain {
           backLeft.getPosition(),
           backRight.getPosition()
         });
+  }
+
+  public void showTelemetry(){
+    frontLeft.showTelemetry();
+    frontRight.showTelemetry();
+    backLeft.showTelemetry();
+    backRight.showTelemetry();
   }
 }

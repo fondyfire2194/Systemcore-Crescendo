@@ -191,11 +191,11 @@ public final class Constants {
                  * 
                  * /* Drive Motor Conversion Factors
                  */
-                public static final double driveConversionPositionFactor = (wheelDiameter.magnitude() * Math.PI)
-                                / driveGearRatio;
-                public static final double driveConversionVelocityFactor = driveConversionPositionFactor / 60.0;
+                // public static final double driveConversionPositionFactor = (wheelDiameter.magnitude() * Math.PI)
+                //                 / driveGearRatio;
+                // public static final double driveConversionVelocityFactor = driveConversionPositionFactor / 60.0;
 
-                public static final double angleConversionFactor = (2 * Math.PI) / angleGearRatio;
+                // public static final double angleConversionFactor = (2 * Math.PI) / angleGearRatio;
 
                 /* Neutral Modes */
                 public static final NeutralMode angleNeutralMode = NeutralMode.BRAKE;

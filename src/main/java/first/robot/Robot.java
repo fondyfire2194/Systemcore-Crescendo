@@ -10,6 +10,7 @@ import org.wpilib.hardware.bus.CANBusMode;
 import org.wpilib.hardware.bus.CANPort;
 import org.wpilib.system.RobotController;
 
+import first.robot.subsystems.Drivetrain;
 import first.robot.subsystems.IntakeSubsystem;
 import first.robot.subsystems.ShooterSubsystem;
 import first.robot.subsystems.TransferSubsystem;
@@ -27,10 +28,10 @@ import first.robot.subsystems.TransferSubsystem;
  */
 public class Robot extends OpModeRobot {
 
-  public TransferSubsystem transfer = new TransferSubsystem();
-  public IntakeSubsystem intake = new IntakeSubsystem();
-  public ShooterSubsystem shooter = new ShooterSubsystem();
-
+//   public TransferSubsystem transfer = new TransferSubsystem();
+//   public IntakeSubsystem intake = new IntakeSubsystem();
+//   public ShooterSubsystem shooter = new ShooterSubsystem();
+public Drivetrain drivetrain = new Drivetrain();
   public CommandGamepad driverController = new CommandGamepad(0);
 
   // public Trigger startTransfer = new Trigger(() ->
@@ -74,8 +75,9 @@ public class Robot extends OpModeRobot {
    */
   @Override
   public void nonePeriodic() {
-    transfer.showTelemetry();
-    intake.showTelemetry();
+    // transfer.showTelemetry();
+    // intake.showTelemetry();
+    drivetrain.showTelemetry();
 
   }
 
